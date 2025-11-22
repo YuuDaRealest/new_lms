@@ -1,0 +1,11 @@
+#!/bin/bash
+echo "🔧 Quick fix PostgreSQL password"
+echo ""
+echo "Chạy lệnh sau trong terminal (cần sudo password):"
+echo ""
+echo "sudo -u postgres psql -c \"ALTER USER postgres PASSWORD 'postgres';\""
+echo "sudo -u postgres psql -c \"CREATE DATABASE lms_db;\""
+echo ""
+echo "Sau đó restart backend:"
+echo "pkill -f 'nest start'"
+echo "cd backend && npm run start:dev"
